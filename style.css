@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  background: #0b1020;
+  color: #e8e6e1;
+  font-family: Georgia, serif;
+  line-height: 1.7;
+}
+main {
+  max-width: 38rem;
+  margin: 10vh auto;
+  padding: 0 1.5rem;
+}
